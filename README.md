@@ -3,7 +3,7 @@
 A UI clone of Microsoft New Outlook that displays Reddit content in place of emails. This works despite Reddit's ban on third-party clients by proxying all calls to Reddit's RSS feeds through the server and aggressively caching them.
 
 > [!WARNING]
-> This repository is archived and is no longer maintained. The hosted version is offline. Reddit throttles RSS requests hard, and every fetch runs through one shared proxy server, so when Reddit rate limits that server's IP it fails for everyone at once. The cache was the main shield against this, and it is not enough to keep the app usable. The code stays up for anyone who wants to host their own instance or learn from it.
+> This repository is archived and is no longer maintained. The hosted version is offline. Reddit throttles RSS requests hard, and every fetch runs through one shared proxy server, so when Reddit rate limits that server's IP it fails for everyone at once. The cache was the main shield against this, and it is not enough to keep the app usable. I'm leaving the code up in case anyone wants to host their own instance or learn from it.
 
 <p align="center">
   <img src="demo.png" alt="Reddit365 screenshot" />
