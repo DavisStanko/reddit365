@@ -1,3 +1,6 @@
+// Reddit365: a Microsoft Outlook clone that shows Reddit content instead of email.
+// Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+// License: GPL-3.0-only (see LICENSE.md).
 "use client";
 
 import { useRef } from "react";
